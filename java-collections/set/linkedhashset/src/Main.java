@@ -11,8 +11,16 @@ void main() {
   System.out.println(lhset2.check("khirou"));
   lhset2.remove("iyad");
   System.out.println(lhset2.displayset());**/
- Ex3 lhset3 = new Ex3();
+ /**Ex3 lhset3 = new Ex3();
  lhset3.addlanguages();
   System.out.println(lhset3.display());
-  System.out.println(lhset3.size());
+  System.out.println(lhset3.size());**/
+ Product p1 = new Product("hoodie",12212221);
+ p1.addsize("S");
+ p1.addsize("L");
+ p1.addsize("XL");
+ p1.addsize("XXL");
+ p1.addsize("M");
+ System.out.println(p1.toString());
+ Stock s1 = new Stock();
 }
